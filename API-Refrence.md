@@ -1,7 +1,7 @@
 ## API Documentation for Campaign India
 
 
-### Get all campaigns
+### 1. Get all campaigns
 
 **URL** : /get/campaigns
 
