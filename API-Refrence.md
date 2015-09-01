@@ -3,10 +3,11 @@
 
 ### Get all campaigns
 
-URL : /get/campaigns
-Method : GET
+**URL** : /get/campaigns
 
-Response : 
+**Method** : GET
+
+**Response** : 
 
     [        
        {
