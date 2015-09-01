@@ -8,7 +8,7 @@ Method : GET
 
 Response : 
 
-[        
+    [        
        {
             img:'/img/camp1.jpeg',
             name:'Udaan',
@@ -32,4 +32,4 @@ Response :
         },
         .
         .
-]
+    ]
