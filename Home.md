@@ -1,5 +1,5 @@
-## Welcome to the campaign-india wiki!
+## Welcome to the WeCare wiki!
 
-* [API Reference](https://github.com/hkasera/campaign-india/wiki/API-Refrence)
+* [API Reference](https://github.com/hkasera/WeCare/wiki/API-Reference)
 
 
