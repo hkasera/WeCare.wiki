@@ -1,4 +1,4 @@
-## API Documentation for Campaign India
+## API Documentation for WeCare
 
 
 ### 1. Get all campaigns
