@@ -2,6 +2,12 @@
 
 **_BASE URL_** : http://campaignindia-funlab.rhcloud.com/
 
+API List : 
+
+* [Get all campaigns](https://github.com/hkasera/WeCare/wiki/API-Reference#1-get-all-campaigns)
+* [Get Campaign Detail](https://github.com/hkasera/WeCare/wiki/API-Reference#2-get-campaign-detail)
+* [Get NGO Detail](https://github.com/hkasera/WeCare/wiki/API-Reference#3-get-ngo-detail)
+
 ### 1. Get all campaigns
 
 **URL** : /get/campaigns
