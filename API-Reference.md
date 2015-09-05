@@ -5,8 +5,8 @@
 API List : 
 
 * [Get all campaigns](https://github.com/hkasera/WeCare/wiki/API-Reference#1-get-all-campaigns)
-* [Get Campaign Detail](https://github.com/hkasera/WeCare/wiki/API-Reference#2-get-campaign-detail)
-* [Get NGO Detail](https://github.com/hkasera/WeCare/wiki/API-Reference#3-get-ngo-detail)
+* [Get campaign detail](https://github.com/hkasera/WeCare/wiki/API-Reference#2-get-campaign-detail)
+* [Get ngo detail](https://github.com/hkasera/WeCare/wiki/API-Reference#3-get-ngo-detail)
 
 ### 1. Get all campaigns
 
