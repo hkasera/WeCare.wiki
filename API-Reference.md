@@ -50,7 +50,7 @@ API List :
 
 **Method** : GET
 
-**Response** : 
+**Response** : https://api.myjson.com/bins/1lsdg
 
 ### 6. Get minimal detail of a campaign
 
@@ -58,7 +58,6 @@ API List :
 
 **Method** : GET
 
-**Response** : 
-
+**Response** : https://api.myjson.com/bins/1nxj8
 
 
