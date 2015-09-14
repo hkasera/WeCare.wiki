@@ -11,7 +11,7 @@ API List :
 
 ### 1. Get all campaigns
 
-**URL** : /get/campaigns
+**URL** : [BASE URL]/get/campaigns
 
 **Method** : GET
 
@@ -19,7 +19,7 @@ API List :
 
 ### 2. Get campaign detail
 
-**URL** : /get/campaign/:id
+**URL** : [BASE URL]/get/campaign/:id
 
 **Method** : GET
 
@@ -28,7 +28,7 @@ API List :
 
 ### 3. Get ngo detail
 
-**URL** : /get/ngo/:id
+**URL** : [BASE URL]/get/ngo/:id
 
 **Method** : GET
 
@@ -36,8 +36,27 @@ API List :
 
 ### 4. Get all ngo
 
-**URL** : /get/ngo
+**URL** : [BASE URL]/get/ngo
 
 **Method** : GET
 
 **Response** : https://api.myjson.com/bins/2x2j8
+
+### 5. Get all campaigns of an ngo
+
+**URL** : [BASE URL]/get/ngo/:id/campaigns
+
+**Method** : GET
+
+**Response** : 
+
+### 6. Get minimal detail of a campaign
+
+**URL** : [BASE URL]/get/campaign/:id/minimal
+
+**Method** : GET
+
+**Response** : 
+
+
+
