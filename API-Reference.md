@@ -1,8 +1,8 @@
 ## API Documentation for WeCare
 
-**_BASE URL_** : http://campaignindia-funlab.rhcloud.com/
+**BASE URL** : http://campaignindia-funlab.rhcloud.com/
 
-API List : 
+**API List** : 
 
 * [Get all campaigns](https://github.com/hkasera/WeCare/wiki/API-Reference#1-get-all-campaigns)
 * [Get campaign detail](https://github.com/hkasera/WeCare/wiki/API-Reference#2-get-campaign-detail)
