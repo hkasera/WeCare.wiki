@@ -1,6 +1,6 @@
 ## API Documentation for WeCare
 
-**BASE URL** : http://campaignindia-funlab.rhcloud.com/
+**BASE URL** : http://wecare-ghci.rhcloud.com/
 
 **API List** : 
 
