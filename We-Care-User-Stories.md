@@ -3,6 +3,7 @@
 ### Actors
 
 * Volunteers
+* NGO
 
 ### User Stories
 
