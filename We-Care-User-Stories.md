@@ -1,9 +1,9 @@
-## List of stories in We Care
+## List of User Stories in We Care
 
 ### Actors
 
 * Volunteers
 
-### Stories
+### User Stories
 
 - [ ] As a volunteer, I want to view all the campaigns
