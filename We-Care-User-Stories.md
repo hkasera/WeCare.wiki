@@ -21,8 +21,16 @@
 
 - [ ] As a volunteer, I want to view a particular campaign detail
 
+- [ ] As a volunteer, I want to signup on the application
+
+- [ ] As a volunteer, I want to login to the application
+
 ##### NGO
 
 - [ ] As an NGO, I want to create campaigns using a console
 
 - [ ] As an NGO, I want to manage campaigns using a console
+
+- [ ] As an NGO, I want to signup on the application with admin rights.
+
+- [ ] As an NGO, I want to login to the application
