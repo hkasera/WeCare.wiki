@@ -7,7 +7,8 @@ Link to the tasks - https://github.com/hkasera/WeCare/issues?q=is%3Aopen+is%3Ais
 
 #### Procedure to follow when picking up a task
 
-* [Fork](https://guides.github.com/activities/forking/) the repository and clone it locally. Connect your local to the original ‘upstream’ repository by adding it as a remote. Pull in changes from ‘upstream’ often so that you stay up to date so that when you submit your pull request, merge conflicts will be less likely. See more detailed instructions [here](https://help.github.com/articles/syncing-a-fork).
+* Read the task carefully and if you think you know what is to be done, go ahead. If not, drop a comment asking for details. You will get a reply soon.
+* To start, [Fork](https://guides.github.com/activities/forking/) the repository and clone it locally. Connect your local to the original ‘upstream’ repository by adding it as a remote. Pull in changes from ‘upstream’ often so that you stay up to date so that when you submit your pull request, merge conflicts will be less likely. See more detailed instructions [here](https://help.github.com/articles/syncing-a-fork).
 * Create a [branch](http://guides.github.com/introduction/flow/) for your edits.
 * Be clear about the steps you took to make your changes.
 * Run your changes against any existing tests if they exist and create new ones when needed.
