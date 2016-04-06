@@ -4,6 +4,12 @@ This will contain a detailed explanation of each of the tasks assigned for RGSoC
 
 Link to the tasks - https://github.com/hkasera/WeCare/issues?q=is%3Aopen+is%3Aissue+milestone%3ARGSoC
 
+### Before picking up the task
+
+* Please do not send code over mail. It is not a good practice. Fork the repo. Create a branch and start making changes there.
+* Always discuss the changes before making it. This will avoid rework.
+* Contributing to the repo does not mean that you are accepted for this project for RGSoC. The decision is made by the community.
+* To be fair to other students, have your queries or doubts on the github issue link itself.
 
 #### Procedure to follow when picking up a task
 
